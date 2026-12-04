@@ -1708,6 +1708,7 @@ export function registerSanadBridgeRoutes(app: Express, verifyFirebaseIdToken: V
       adId: typeof rawCtx.adId === 'string' ? rawCtx.adId.slice(0, 80) : undefined,
       attachedImages,
       categories: categoriesList,
+      marketId: 'abbasiya',
       marketName: 'سوق العباسية',
     };
 
